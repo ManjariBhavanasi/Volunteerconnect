@@ -1,0 +1,151 @@
+import { StyleSheet } from 'react-native';
+
+export const ui = StyleSheet.create({
+    input: {
+        borderColor: '#0671E0',
+        borderWidth: 1,
+        backgroundColor: '#fff',
+        width: '80%',
+        marginBottom: 8,
+        padding: 10,
+        borderRadius: 7,
+        color: '#000',
+    },
+    btntext: {
+        fontSize: 15,
+        fontWeight: '600',
+        color: '#ABBED1',
+    },
+    image: {
+        width: 50,
+        height: 50,
+        borderRadius: 50,
+        marginBottom: 8,
+    },
+    label: {
+        position: 'absolute',
+        backgroundColor: 'white',
+        left: 20,
+        top: -8,
+        zIndex: 999,
+        paddingHorizontal: 4,
+        fontSize: 12,
+        color: '#000',
+    },
+    labelContainer: {
+        backgroundColor: 'transparent',
+        width: '100%',
+        alignItems: 'center',
+        marginTop: 10,
+    },
+    placeholderStyle: {
+        fontSize: 16,
+        color: '#000',
+    },
+    selectedTextStyle: {
+        fontSize: 16,
+        color: '#000',
+    },
+    itemText: {
+        color: '#000',
+        fontSize: 12,
+    },
+    iconStyle: {
+        width: 20,
+        height: 20,
+    },
+    inputSearchStyle: {
+        height: 40,
+        fontSize: 16,
+        color: '#000',
+    },
+    blueColor: {
+        color: '#00f',
+    },
+    redColor: {
+        color: '#f00',
+    },
+    icons: {
+        paddingHorizontal: 10,
+        borderWidth: 1,
+        borderColor: 'rgba(0, 0, 0, 0.7)',
+        flexDirection: 'row',
+        borderRadius: 20,
+        height: 30,
+        position: 'absolute',
+        justifyContent: 'center',
+        alignItems: 'center',
+        backgroundColor: 'rgba(255, 255, 255, 0.7)',
+        bottom: 20,
+    },
+    cardElevated: {
+        backgroundColor: '#FFFFFF',
+        elevation: 3,
+        shadowOffset: {
+            width: 1,
+            height: 1,
+        },
+        shadowOpacity: 0.5,
+        shadowRadius: 2,
+        shadowColor: '#000',
+    },
+    card: {
+        width: 350,
+        minHeight: 360,
+        borderRadius: 6,
+        marginVertical: 12,
+    },
+    cardImage: {
+        height: 180,
+        marginBottom: 8,
+    },
+    cardBody: {
+        flex: 1,
+        flexGrow: 1,
+        paddingHorizontal: 12,
+    },
+    cardTitle: {
+        color: '#000000',
+        fontSize: 22,
+        fontWeight: 'bold',
+        marginBottom: 4,
+    },
+    cardLabel: {
+        color: '#000000',
+        fontSize: 14,
+        marginBottom: 6,
+        marginVertical: 5,
+        textTransform: 'capitalize',
+    },
+    cardDescription: {
+        color: '#242B2E',
+        fontSize: 12,
+        marginBottom: 12,
+        marginTop: 6,
+        flexShrink: 1,
+    },
+    cardFooter: {
+        color: '#000000',
+    },
+    container: {
+        flex: 1,
+        backgroundColor: '#fff',
+        justifyContent: 'center',
+        alignItems: 'center',
+    },
+    time: {
+        color: '#000',
+    },
+    imageBox: {
+        borderColor: '#0671E0',
+        borderWidth: 1,
+        backgroundColor: '#fff',
+        width: '80%',
+        marginBottom: 8,
+        padding: 10,
+        borderRadius: 7,
+        flex: 1,
+        justifyContent: 'center',
+        alignItems: 'center',
+    },
+});
